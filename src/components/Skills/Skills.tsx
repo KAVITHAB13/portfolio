@@ -39,23 +39,23 @@ export default function Skills() {
     );
 
     return (
-        <section id="skills" className="section bg-background-secondary py-[100px]" ref={ref}>
+        <section id="skills" className="section bg-background-secondary" ref={ref}>
             <div className="container relative z-[2]">
-                <div className="section-header text-center mb-16">
+                <div className="section-header text-center">
                     <span className="section-tag">Internal Stack</span>
                     <h2 className="section-title">Technical <span className="gradient-text">Skills</span></h2>
                     <div className="divider" />
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 relative z-[2]">
-                    {renderSkillCategory('AI & Large Language Models', skills.ai)}
-                    {renderSkillCategory('Programming Languages', skills.programming)}
-                    {renderSkillCategory('Frontend & Web', skills.frontend)}
-                    {renderSkillCategory('Databases & Infrastructure', [...skills.databases, ...skills.tools])}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 relative z-[2]">
+                    {renderSkillCategory('Generative AI & Prompting', skills.ai)}
+                    {renderSkillCategory('AWS Cloud & Serverless', skills.cloud)}
+                    {renderSkillCategory('Backend & Full-Stack', [...skills.programming, ...skills.frontend])}
+                    {renderSkillCategory('Databases & DevTools', [...skills.databases, ...skills.tools])}
                 </div>
 
                 {/* Floating background glow effect */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-accent-violet/10 blur-[100px] pointer-events-none z-[1] rounded-full" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] sm:w-[400px] h-[260px] sm:h-[400px] bg-accent-violet/10 blur-[100px] pointer-events-none z-[1] rounded-full" />
             </div>
         </section>
     );

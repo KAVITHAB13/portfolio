@@ -17,9 +17,9 @@ export default function Academic() {
     };
 
     return (
-        <section id="education" className="section bg-background-secondary py-[100px]" ref={ref}>
+        <section id="education" className="section bg-background-secondary" ref={ref}>
             <div className="container">
-                <div className="grid grid-cols-1 md:grid-cols-[1.2fr,1fr] gap-[64px]">
+                <div className="grid grid-cols-1 md:grid-cols-[1.2fr,1fr] gap-10 md:gap-12 lg:gap-16">
                     {/* Education Side */}
                     <div className="flex flex-col gap-8">
                         <div className="flex items-center gap-4 text-accent-cyan-light">

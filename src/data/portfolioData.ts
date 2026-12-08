@@ -1,41 +1,76 @@
 export const personalInfo = {
-    name: "Kavitha B",
+    name: "Kavitha Balaji",
+    role: "Technology AI Developer",
+    company: "Elite Digital Logistics",
     email: "kavithabalaji108@gmail.com",
-    location: "Tamil Nadu, India",
+    location: "Chennai ,Tamil Nadu, India",
     linkedin: "https://www.linkedin.com/in/kavitha-b-430423280",
     github: "https://github.com/KAVITHAB13",
-    summary: "Dynamic Full-Stack AI Developer specializing in GenAI, RAG, and LLM orchestration. Experienced in building scalable AI applications with React and Python, transforming complex datasets into mission-critical insights.",
+    summary: "Technology AI Developer at Elite Digital Logistics building intelligent, scalable Generative AI and AWS cloud automation solutions using Amazon Bedrock, AWS Lambda, DynamoDB, and Node.js.",
+    aboutParagraphs: [
+        "I am currently working as a Technology AI Developer at Elite Digital Logistics, where I work on building intelligent and scalable solutions using Generative AI and cloud technologies.",
+        "My work focuses on Generative AI, prompt engineering, data extraction, and developing AI-driven automation solutions. I work extensively with AWS services, including AWS Lambda, Amazon Bedrock, and Amazon DynamoDB, along with Node.js to build and integrate scalable backend services and AI workflows.",
+        "I have hands-on experience in designing prompts, extracting and processing structured information from documents, integrating AI models into business workflows, and developing cloud-based solutions that improve automation and operational efficiency.",
+        "I am passionate about Generative AI, cloud technologies, and full-stack development, and I enjoy building practical AI solutions that solve real-world business problems.",
+    ],
 };
 
-export const experience = [
+export interface ExperienceItem {
+    id: number;
+    role: string;
+    company: string;
+    companyType?: string;
+    period: string;
+    location?: string;
+    description: string;
+    tags?: string[];
+    current: boolean;
+}
+
+export const experience: ExperienceItem[] = [
     {
         id: 1,
-        role: "Full-Stack AI develper",
-        company: "DataMoo.AI",
-        //companyType: "A Product of Finari",
-        period: "Oct 2025 - Present",
-        location: "Chennai, TN",
-        description: "Architecting Generative AI solutions using RAG and agentic workflows. Optimized vector database retrieval  and integrated LLMs (OpenAI/Anthropic) with React/FastAPI frontends to automate complex legal and data analysis tasks.",
-        tags: ["Generative AI", "RAG", "LLMs", "React", "Python", "Postgresql"],
+        role: "Technology AI Developer",
+        company: "Elite Digital Logistics",
+        period: "May 2026 - Present",
+        description: "Building intelligent and scalable AI-driven automation solutions using Generative AI and AWS cloud services. Designing prompts, extracting and processing structured information from documents, and integrating Amazon Bedrock, AWS Lambda, Amazon DynamoDB, Amazon CloudWatch, and Node.js into production business workflows.",
+        tags: [
+            "Generative AI",
+            "Prompting",
+            "Data Extraction",
+            "Amazon Bedrock",
+            "AWS Lambda",
+            "Amazon DynamoDB",
+            "CloudWatch",
+            "Node.js",
+        ],
         current: true,
     },
     {
         id: 2,
-        role: "Data Analyst Intern",
-        company: "IT Resonance",
-        period: "Jul 2025 - Sept 2025",
+        role: "Full-Stack AI Developer",
+        company: "DataMoo.AI",
+        period: "Oct 2025 - Apr 2026",
         location: "Chennai, TN",
-        description: "Learnt and explored Generative AI concepts and worked on practical implementations like LLMs and RAG",
-        // tags: ["React", "Node.js", "Express", "PostgreSQL", "JavaScript"],
+        description: "Architected Generative AI solutions using RAG and agentic workflows. Optimized vector database retrieval and integrated LLMs (OpenAI/Anthropic) with React/FastAPI frontends to automate complex legal and data analysis tasks.",
+        tags: ["Generative AI", "RAG", "LLMs", "React", "Python", "PostgreSQL"],
         current: false,
     },
     {
         id: 3,
+        role: "Data Analyst Intern",
+        company: "IT Resonance",
+        period: "Jul 2025 - Sept 2025",
+        location: "Chennai, TN",
+        description: "Learnt and explored Generative AI concepts and worked on practical implementations like LLMs and RAG.",
+        current: false,
+    },
+    {
+        id: 4,
         role: "Full-Stack Intern",
         company: "FINARI",
         period: "June 2024 - Jul 2024",
         description: "Learnt and explored mobile app development using React Native. Gained practical knowledge through hands-on development and API integration.",
-        // tags: ["Data Analysis", "SQL", "Tableau", "Python", "Excel"],
         current: false,
     },
 ];
@@ -53,31 +88,38 @@ export const education = [
 export const skills = {
     ai: [
         { name: "Generative AI", icon: "🤖" },
-        { name: "LLM ", icon: "🧠" },
+        { name: "Prompt Engineering", icon: "✍️" },
+        { name: "Data Extraction", icon: "📄" },
+        { name: "Amazon Bedrock", icon: "🪨" },
+        { name: "LLMs", icon: "🧠" },
         { name: "RAG Pipelines", icon: "🔍" },
         { name: "LangChain", icon: "🦜" },
-        { name: "Prompt Engineering", icon: "✍️" },
+    ],
+    cloud: [
+        { name: "AWS Services", icon: "☁️" },
+        { name: "AWS Lambda", icon: "⚡" },
+        { name: "Amazon DynamoDB", icon: "🗄️" },
+        { name: "Amazon CloudWatch", icon: "📊" },
     ],
     programming: [
+        { name: "Node.js", icon: "🟢" },
         { name: "Python", icon: "🐍" },
-        { name: "JavaScript/TypeScript", icon: "📜" },
+        { name: "JavaScript / TypeScript", icon: "📜" },
         { name: "React.js", icon: "⚛️" },
-        { name: "FastAPI", icon: "⚡" },
+        { name: "FastAPI", icon: "🚀" },
     ],
     frontend: [
         { name: "Tailwind CSS", icon: "🎨" },
-        { name: "Bootstrap", icon: "🎨" }
-        // { name: "Redux/Context API", icon: "🔄" },
+        { name: "Bootstrap", icon: "🎨" },
     ],
     databases: [
-        // { name: "MongoDB", icon: "🍃" },
         { name: "PostgreSQL", icon: "🐘" },
         { name: "Pinecone (Vector DB)", icon: "🌲" },
     ],
     tools: [
-        { name: "Git/GitHub", icon: "🐙" },
+        { name: "Git / GitHub", icon: "🐙" },
         { name: "Docker", icon: "🐳" },
-        { name: "Postman", icon: "🚀" },
+        { name: "Postman", icon: "📮" },
     ],
 };
 

@@ -17,7 +17,7 @@ export default function Projects() {
     };
 
     return (
-        <section id="projects" className="section bg-background-primary py-[100px]" ref={ref}>
+        <section id="projects" className="section bg-background-primary" ref={ref}>
             <div className="container">
                 <div className="section-header">
                     <span className="section-tag">Showcase</span>
@@ -26,7 +26,7 @@ export default function Projects() {
                 </div>
 
                 <motion.div
-                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
+                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16"
                     variants={containerVariants}
                     initial="hidden"
                     animate={inView ? 'visible' : 'hidden'}
@@ -34,7 +34,7 @@ export default function Projects() {
                     {projects.map((project) => (
                         <motion.div
                             key={project.id}
-                            className={`card flex flex-col p-8 min-h-[420px] group relative ${project.highlight ? 'border-border-accent bg-accent-gradient/5' : ''
+                            className={`card flex flex-col p-6 sm:p-8 h-full group relative ${project.highlight ? 'border-border-accent bg-accent-gradient/5' : ''
                                 }`}
                             variants={cardVariants}
                         >

@@ -8,26 +8,26 @@ export default {
         extend: {
             colors: {
                 background: {
-                    primary: '#080b14',
-                    secondary: '#0d1117',
-                    card: '#111827',
-                    'card-hover': '#1a2332',
-                    glass: 'rgba(17,24,39,0.6)',
+                    primary: 'rgb(var(--bg-primary) / <alpha-value>)',
+                    secondary: 'rgb(var(--bg-secondary) / <alpha-value>)',
+                    card: 'rgb(var(--bg-card) / <alpha-value>)',
+                    'card-hover': 'rgb(var(--bg-card-hover) / <alpha-value>)',
+                    glass: 'var(--bg-glass)',
                 },
                 accent: {
-                    violet: '#7c3aed',
-                    'violet-light': '#a78bfa',
-                    cyan: '#06b6d4',
-                    'cyan-light': '#67e8f9',
+                    violet: 'rgb(var(--accent-violet) / <alpha-value>)',
+                    'violet-light': 'rgb(var(--accent-violet-light) / <alpha-value>)',
+                    cyan: 'rgb(var(--accent-cyan) / <alpha-value>)',
+                    'cyan-light': 'rgb(var(--accent-cyan-light) / <alpha-value>)',
                 },
                 text: {
-                    primary: '#f1f5f9',
-                    secondary: '#94a3b8',
-                    muted: '#64748b',
+                    primary: 'rgb(var(--text-primary) / <alpha-value>)',
+                    secondary: 'rgb(var(--text-secondary) / <alpha-value>)',
+                    muted: 'rgb(var(--text-muted) / <alpha-value>)',
                 },
                 border: {
-                    subtle: 'rgba(255,255,255,0.06)',
-                    accent: 'rgba(124,58,237,0.3)',
+                    subtle: 'var(--border-subtle)',
+                    accent: 'var(--border-accent)',
                 }
             },
             backgroundImage: {
@@ -39,9 +39,9 @@ export default {
                 display: ['Outfit', 'Inter', 'sans-serif'],
             },
             boxShadow: {
-                'card': '0 4px 24px rgba(0,0,0,0.4)',
-                'glow': '0 0 40px rgba(124,58,237,0.15)',
-                'cyan': '0 0 30px rgba(6,182,212,0.15)',
+                'card': 'var(--shadow-card)',
+                'glow': 'var(--shadow-glow)',
+                'cyan': 'var(--shadow-cyan)',
             },
             animation: {
                 'pulse-glow': 'pulse-glow 2s infinite',

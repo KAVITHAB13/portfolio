@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { FiGithub, FiLinkedin, FiMail, FiDownload, FiArrowDown } from 'react-icons/fi';
 import { personalInfo } from '../../data/portfolioData';
-import profileImg from '../../assets/photo/profile.jpg';
+import profileImg from '../../assets/photo/profile.jpeg';
 
 const particles = Array.from({ length: 15 }, (_, i) => ({
     id: i,
@@ -14,7 +14,7 @@ const particles = Array.from({ length: 15 }, (_, i) => ({
 
 export default function Hero() {
     return (
-        <section id="hero" className="min-h-screen flex items-center relative overflow-hidden pt-[70px]">
+        <section id="hero" className="min-h-screen flex items-center relative overflow-hidden pt-[96px] pb-16 lg:pt-[70px] lg:pb-20">
             {/* Floating particles background */}
             <div className="absolute inset-0 pointer-events-none z-[1]" aria-hidden="true">
                 {particles.map(p => (
@@ -39,25 +39,33 @@ export default function Hero() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    <div className="flex items-center justify-center lg:justify-start gap-3 text-accent-cyan-light font-medium text-[1.1rem] mb-4">
-                        <span className="text-[1.4rem]">👋</span>
+                    {/* <div className="flex items-center justify-center lg:justify-start gap-3 text-accent-cyan-light font-medium text-[1.05rem] sm:text-[1.1rem] mb-3">
+                        <span className="text-[1.3rem] sm:text-[1.4rem]">👋</span>
                         <span>Hello, I'm</span>
-                    </div>
+                    </div> */}
 
-                    <h1 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.1] mb-3 font-display font-bold">
+                    <h1 className="text-[clamp(2.35rem,6vw,4.5rem)] leading-[1.08] mb-3 font-display font-bold">
                         <span className="gradient-text">{personalInfo.name}</span>
                     </h1>
 
-                    <div className="text-[clamp(1.2rem,2.5vw,1.8rem)] font-semibold text-text-primary mb-6 min-h-[1.4em]">
+                    {/* Role & Company Tagline */}
+                    <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-2 rounded-full bg-accent-violet/10 border border-border-accent text-[0.9rem] sm:text-[1rem] font-medium mb-4 backdrop-blur-sm">
+                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" aria-hidden="true" />
+                        <span className="text-text-primary font-semibold">{personalInfo.role}</span>
+                        <span className="text-text-muted">at</span>
+                        <span className="text-accent-cyan-light font-semibold">{personalInfo.company}</span>
+                    </div>
+
+                    <div className="text-[clamp(1.15rem,2.4vw,1.7rem)] font-semibold text-text-primary mb-5 min-h-[1.5em]">
                         <TypeAnimation
                             sequence={[
-                                'Full-Stack AI Developer',
+                                'Generative AI & Prompt Engineering',
                                 2500,
-                                'Generative AI Engineer',
+                                'AWS Bedrock & Lambda Solutions',
                                 2500,
-                                'LLM & RAG Pipeline',
+                                'Intelligent Data Extraction',
                                 2500,
-                                'React & Python Developer',
+                                'Node.js, Python & React Developer',
                                 2500,
                             ]}
                             wrapper="span"
@@ -66,28 +74,28 @@ export default function Hero() {
                         />
                     </div>
 
-                    <p className="text-[1.1rem] text-text-secondary leading-[1.7] mb-8 max-w-[580px] mx-auto lg:mx-0">
+                    <p className="text-[1rem] sm:text-[1.1rem] text-text-secondary leading-[1.7] mb-8 max-w-[580px] mx-auto lg:mx-0">
                         {personalInfo.summary}
                     </p>
 
-                    <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
-                        <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full sm:w-auto px-10">
+                    <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8 lg:mb-10">
+                        <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-primary justify-center w-full sm:w-auto px-8 sm:px-10">
                             <FiLinkedin size={18} /> Connect on LinkedIn
                         </a>
-                        <a href="/resume/Kavitha_B_Resume.pdf" download className="btn btn-outline w-full sm:w-auto px-10">
+                        <a href="/resume/KAVITHA%20B_Resume.pdf" download="Kavitha_B_Resume.pdf" className="btn btn-outline justify-center w-full sm:w-auto px-8 sm:px-10">
                             <FiDownload size={18} /> Download Resume
                         </a>
                     </div>
 
-                    <div className="hidden lg:flex items-center gap-6 mt-10">
-                        <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent-violet-light transition-all duration-300 w-10 h-10 rounded-full bg-white/5 border border-border-subtle flex items-center justify-center hover:shadow-glow hover:-translate-y-1"><FiGithub size={20} /></a>
-                        <a href={`mailto:${personalInfo.email}`} className="text-text-muted hover:text-accent-violet-light transition-all duration-300 w-10 h-10 rounded-full bg-white/5 border border-border-subtle flex items-center justify-center hover:shadow-glow hover:-translate-y-1"><FiMail size={20} /></a>
-                        <div className="w-20 h-[1px] bg-border-subtle" />
+                    <div className="flex items-center justify-center lg:justify-start gap-5 mt-6 lg:mt-8">
+                        <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="text-text-muted hover:text-accent-violet-light transition-all duration-300 w-10 h-10 rounded-full bg-background-card border border-border-subtle flex items-center justify-center hover:shadow-glow hover:-translate-y-1"><FiGithub size={20} /></a>
+                        <a href={`mailto:${personalInfo.email}`} aria-label="Send Email" className="text-text-muted hover:text-accent-violet-light transition-all duration-300 w-10 h-10 rounded-full bg-background-card border border-border-subtle flex items-center justify-center hover:shadow-glow hover:-translate-y-1"><FiMail size={20} /></a>
+                        <div className="hidden lg:block w-20 h-[1px] bg-border-subtle" />
                     </div>
                 </motion.div>
 
                 <motion.div
-                    className="relative shrink-0 flex items-center justify-center w-[clamp(300px,35vw,450px)] aspect-square"
+                    className="relative shrink-0 flex items-center justify-center w-[min(74vw,270px)] sm:w-[330px] lg:w-[400px] xl:w-[430px] aspect-square"
                     initial={{ opacity: 0, x: 60, scale: 0.9 }}
                     animate={{ opacity: 1, x: 0, scale: 1 }}
                     transition={{ delay: 0.3, duration: 0.9 }}
@@ -97,7 +105,6 @@ export default function Hero() {
                     <div className="absolute w-[90%] h-[90%] rounded-full border-2 border-dashed border-border-accent opacity-50 animate-rotate-ccw" />
 
                     <div className="w-[85%] h-[85%] bg-background-card border-4 border-background-primary z-[5] shadow-glow animate-blob overflow-hidden flex items-center justify-center">
-                        {/* Using a placeholder if profile image not yet uploaded by user in new location, but configured path for it */}
                         <img
                             src={profileImg}
                             alt="Kavitha B"
@@ -107,25 +114,25 @@ export default function Hero() {
                     </div>
 
                     <motion.div
-                        className="absolute z-[10] top-[5%] right-[-5%] bg-background-secondary/80 backdrop-blur-md px-5 py-3 rounded-md border border-border-accent font-semibold text-[0.9rem] shadow-card whitespace-nowrap hidden sm:flex items-center gap-2"
+                        className="absolute z-[10] top-[5%] right-[-5%] bg-background-secondary/80 backdrop-blur-md px-4 py-2.5 sm:px-5 sm:py-3 rounded-md border border-border-accent font-semibold text-[0.85rem] sm:text-[0.9rem] shadow-card whitespace-nowrap hidden sm:flex items-center gap-2"
                         animate={{ y: [-8, 8, -8] }}
                         transition={{ duration: 4, repeat: Infinity }}
                     >
                         <span>🤖</span> Generative AI
                     </motion.div>
                     <motion.div
-                        className="absolute z-[10] bottom-[10%] left-[-5%] bg-background-secondary/80 backdrop-blur-md px-5 py-3 rounded-md border border-border-accent font-semibold text-[0.9rem] shadow-card whitespace-nowrap hidden sm:flex items-center gap-2"
+                        className="absolute z-[10] bottom-[10%] left-[-5%] bg-background-secondary/80 backdrop-blur-md px-4 py-2.5 sm:px-5 sm:py-3 rounded-md border border-border-accent font-semibold text-[0.85rem] sm:text-[0.9rem] shadow-card whitespace-nowrap hidden sm:flex items-center gap-2"
                         animate={{ y: [8, -8, 8] }}
                         transition={{ duration: 3.5, repeat: Infinity }}
                     >
-                        <span>⚡</span> Full-Stack Dev
+                        <span>☁️</span> AWS & Bedrock
                     </motion.div>
                 </motion.div>
             </div>
 
             <motion.a
                 href="#about"
-                className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 text-text-muted text-[0.8rem] uppercase tracking-[0.2em] no-underline hover:text-text-primary transition-all duration-300"
+                className="hidden lg:flex absolute bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-2 text-text-muted text-[0.8rem] uppercase tracking-[0.2em] no-underline hover:text-text-primary transition-all duration-300"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1.2 }}
